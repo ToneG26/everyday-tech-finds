@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://everyday-tech-finds.antoniorosa354.workers.dev/sitemap.xml

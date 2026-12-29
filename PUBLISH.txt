@@ -1,10 +1,1 @@
-FREE PUBLISHING
-1. Create a GitHub account at github.com.
-2. Create a public repository named everyday-tech-finds.
-3. Upload all HTML files and style.css from this ZIP to the repository root. Commit changes.
-4. Settings > Pages > Deploy from a branch > main > / (root) > Save.
-5. Wait for the published URL shown in Pages. Open it and test all links.
-6. Submit that public URL to Amazon Associates. Review current eligibility rules first.
-7. Personalize About, add a real contact method, and expand guides with your own expertise.
-8. When enrolled, add your own approved affiliate links and nearby disclosures, and include the required statement: As an Amazon Associate I earn from qualifying purchases. Update privacy policy for actual integrations.
-No affiliate links or tracking are active in this starter site.
+Upload all extracted files to the root of your existing GitHub repository and commit to main. Check Cloudflare Deployments and test the live site. Submit sitemap.xml in Google Search Console after verifying ownership. Affiliate links are tagged Amazon search links; verify them with Associates Link Checker or replace with SiteStripe-generated links if necessary. No prices or product listing availability have been verified. Add a real contact method before final review.
